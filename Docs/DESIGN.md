@@ -1,0 +1,2 @@
+1.Because referencing songs avoids data duplication, keeps playlists lightweight, and makes updates to a song reflect everywhere it’s used.
+2.To avoid duplicating artist data and ensure that any update to an artist is automatically reflected in all their songs.
